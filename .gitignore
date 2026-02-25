@@ -1,0 +1,20 @@
+# Ignore large data scans
+*.json
+drive_analysis*
+google_drive_files.json
+icloud_drive_files.json
+icloud_complete_files.json
+
+# Ignore credentials
+*.token
+credentials/
+.env
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Logs
+logs/
+*.log
